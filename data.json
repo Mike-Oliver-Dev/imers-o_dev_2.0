@@ -1,0 +1,338 @@
+[
+  {
+    "nome": "Quem somos nós",
+    "descricao": "Somos a EcoLógica, seu ponto de encontro entre sustentabilidade e informação. Você sabia que 1 litro de óleo contamina até 25 mil litros de água? Nosso objetivo é transformar a dúvida em ação, trazendo a lógica (e a informação!) para o descarte correto do óleo de cozinha",
+    "data_criacao": "2025",
+    "link": "https://www.instagram.com/ecologicaes027?igsh=bWdzZzNwdzhoeDZt"
+  },
+  {
+    "nome": "Porque não descartar o óleo de cozinha no ralo da pia?",
+    "descricao": "Fatbergs são grandes massas de gordura solidificada, óleos de cozinha e resíduos sólidos (como lenços umedecidos, cotonetes e plásticos) que se acumulam e endurecem nos sistemas de esgoto. O termo é um neologismo que combina fat (gordura em inglês) com iceberg, devido ao seu tamanho e ao fato de estarem escondidos debaixo da superfície.",
+    "data_criacao": "2025",
+    "link": "https://olhardigital.com.br/2025/08/26/ciencia-e-espaco/entenda-como-os-fatbergs-ameacam-sistemas-de-esgoto"
+  },
+  {
+    "nome": "Como descartar pilhas e baterias?",
+    "descricao": "Pilhas e baterias contêm metais pesados como mercúrio, chumbo e cádmio. Quando descartadas no lixo comum, essas substâncias tóxicas podem vazar, contaminar o solo e os lençóis freáticos, representando um grande risco para o meio ambiente e a saúde pública. [5, 9, 13, 17]",
+    "data_criacao": "2025",
+    "link": "https://www.ecycle.com.br/pilhas-e-baterias/como-descartar/"
+  },
+  {
+    "nome": "O que é Lixo Eletrônico (e-lixo)?",
+    "descricao": "Refere-se a qualquer dispositivo eletrônico que chegou ao fim de sua vida útil. [1] O descarte incorreto libera substâncias tóxicas no ambiente. [22] A forma correta de descartar é através de pontos de coleta específicos, onde os materiais podem ser reciclados e reaproveitados, evitando a contaminação e a extração de novos recursos naturais. [1, 19, 25]",
+    "data_criacao": "2023",
+    "link": "https://eletronjun.com.br/2023/05/11/lixo-eletronico/?gad_source=1&gad_campaignid=20498033219&gbraid=0AAAAADL0O947K0rwtqtgpCgot1bz0-Vtg&gclid=CjwKCAiA_orJBhBNEiwABkdmjN_5uSi16RXFWbUSr-HmmhQygkO9AKBCvPh5ThRwfev4xRqat8LKtxoCcH0QAvD_BwE"
+  },
+  {
+    "nome": "Quais os benefícios da compostagem doméstica?",
+    "descricao": "A compostagem é um processo natural que transforma resíduos orgânicos (restos de alimentos, folhas, etc.) em adubo de alta qualidade. [2] Fazer compostagem em casa reduz em até 50% o volume de lixo enviado para aterros, diminui a emissão de gases de efeito estufa e enriquece o solo de jardins e hortas sem o uso de fertilizantes químicos. [11, 21, 28]",
+    "data_criacao": "2023",
+    "link": "https://www.usebob.com.br/blogs/news/compostagem-domestica-por-que-e-como-fazer?sol_source=google&sol_content=&sol_campaign=22948031512&gad_source=1&gad_campaignid=22944022292&gbraid=0AAAAACeDVVqtYCKv1XI1dTspT-kFI1WQL&gclid=CjwKCAiA_orJBhBNEiwABkdmjNFUMrpkJAp5Me8iKYL6qGXqzB9KMhwdOzZkD-CPINeQYwuNg8rM1RoC1JkQAvD_BwE"
+  },
+  {
+    "nome": "Por que não se deve jogar medicamentos no lixo ou esgoto?",
+    "descricao": "Medicamentos descartados de forma incorreta podem contaminar o solo e a água com substâncias químicas que os sistemas de tratamento convencionais não conseguem remover. [4, 6] Esses resíduos afetam a vida aquática e podem contribuir para a criação de bactérias super-resistentes, além de representarem um risco para a saúde humana. [3, 12, 16]",
+    "data_criacao": "2024",
+    "link": "https://www.cofen.gov.br/medicamentos-nao-devem-ser-descartados-em-lixos-comuns/"
+  },
+  {
+    "nome": "Produção de Biodiesel a partir de Óleo Residual",
+    "descricao": "Detalhes sobre o processo de transesterificação que transforma o óleo de cozinha usado em biodiesel, um combustível sustentável.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/biodiesel_processo",
+    "tags": [
+      "biodiesel",
+      "transesterificação",
+      "energia renovável",
+      "reciclagem"
+    ]
+  },
+  {
+    "nome": "Pontos de Entrega Voluntária (PEVs) de Óleo de Cozinha",
+    "descricao": "Guia completo sobre como funcionam os Pontos de Entrega Voluntária, sua localização estratégica e a logística de coleta urbana.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/pevs_oleo",
+    "tags": [
+      "coleta urbana",
+      "PEVs",
+      "logística reversa",
+      "descarte correto"
+    ]
+  },
+  {
+    "nome": "Como Fazer Sabão Caseiro com Óleo de Fritura Usado",
+    "descricao": "Instruções passo a passo para a reciclagem doméstica do óleo, transformando-o em sabão por meio do processo de saponificação.",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/sabaocaseiro_oleo",
+    "tags": [
+      "saponificação",
+      "reciclagem doméstica",
+      "uso alternativo",
+      "sustentabilidade"
+    ]
+  },
+  {
+    "nome": "Impacto Ambiental do Descarte Incorreto de Óleo",
+    "descricao": "Análise detalhada dos danos causados pelo despejo de óleo na rede de esgoto e nos corpos d'água, focando na poluição hídrica.",
+    "data_criacao": "2021",
+    "link": "https://exemplo.com/poluicao_oleo",
+    "tags": [
+      "meio ambiente",
+      "poluição hídrica",
+      "esgoto",
+      "conscientização"
+    ]
+  },
+  {
+    "nome": "Coleta Seletiva Porta a Porta de Óleo de Cozinha",
+    "descricao": "Descrição de programas municipais que oferecem coleta programada de óleo saturado diretamente nas residências.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/coleta_porta_a_porta",
+    "tags": [
+      "programas municipais",
+      "coleta seletiva",
+      "logística",
+      "resíduos"
+    ]
+  },
+  {
+    "nome": "Armazenamento Seguro de Óleo Usado em Casa",
+    "descricao": "Melhores práticas e dicas de segurança para armazenar o óleo de cozinha usado em recipientes adequados antes da reciclagem.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/armazenamento_seguro",
+    "tags": [
+      "segurança",
+      "dicas domésticas",
+      "pré-coleta",
+      "recipientes"
+    ]
+  },
+  {
+    "nome": "Utilização do Glicerol (Subproduto do Biodiesel)",
+    "descricao": "Exploração dos usos secundários e valorização do glicerol, o subproduto gerado durante a produção de biodiesel a partir de óleos.",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/usos_glicerol",
+    "tags": [
+      "subprodutos",
+      "glicerol",
+      "química verde",
+      "aproveitamento"
+    ]
+  },
+  {
+    "nome": "Tecnologias de Pré-tratamento do Óleo para Reciclagem",
+    "descricao": "Visão geral das etapas de filtração, decantação e remoção de impurezas necessárias para otimizar o óleo para processamento industrial.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/pret tratamento_industrial",
+    "tags": [
+      "tecnologia",
+      "filtração",
+      "processamento industrial",
+      "qualidade"
+    ]
+  },
+  {
+    "nome": "O Papel das Cooperativas na Coleta de Óleo Usado",
+    "descricao": "Estudo sobre como as cooperativas de reciclagem organizam a coleta e garantem a renda dos catadores através do óleo de cozinha.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/cooperativas_oleo",
+    "tags": [
+      "cooperativismo",
+      "inclusão social",
+      "catadores",
+      "logística"
+    ]
+  },
+  {
+    "nome": "Reciclagem de Óleo em Escolas e Universidades",
+    "descricao": "Modelos de programas educacionais e pontos de coleta implementados em instituições de ensino para envolver a comunidade acadêmica.",
+    "data_criacao": "2021",
+    "link": "https://exemplo.com/programas_escolas",
+    "tags": [
+      "educação ambiental",
+      "instituições",
+      "engajamento",
+      "coleta"
+    ]
+  },
+  {
+    "nome": "Legislação Brasileira sobre Descarte de Óleo",
+    "descricao": "Revisão das leis federais, estaduais e municipais que regulamentam a coleta, transporte e destinação final do óleo de cozinha usado.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/legislacao_oleo",
+    "tags": [
+      "regulamentação",
+      "legislação",
+      "normas",
+      "responsabilidade"
+    ]
+  },
+  {
+    "nome": "Conversão de Óleo Usado em Lubrificantes Industriais",
+    "descricao": "Pesquisa sobre métodos alternativos que transformam o óleo de fritura em graxas e lubrificantes utilizados na indústria.",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/lubrificantes_oleo",
+    "tags": [
+      "uso industrial",
+      "lubrificantes",
+      "alternativas",
+      "inovação"
+    ]
+  },
+  {
+    "nome": "Benefícios Econômicos da Cadeia de Reciclagem de Óleo",
+    "descricao": "Análise da geração de emprego, renda e redução de custos operacionais (tratamento de esgoto) promovidos pela reciclagem.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/economia_reciclagem",
+    "tags": [
+      "economia circular",
+      "geração de renda",
+      "benefícios",
+      "custos"
+    ]
+  },
+  {
+    "nome": "Microalgas e o Uso de Óleo Residual para Cultivo",
+    "descricao": "Estudos de biotecnologia que utilizam o óleo de cozinha usado como fonte de carbono para o cultivo de microalgas.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/microalgas_biotec",
+    "tags": [
+      "biotecnologia",
+      "pesquisa",
+      "inovação",
+      "biocombustíveis"
+    ]
+  },
+  {
+    "nome": "Certificação e Rastreabilidade do Óleo Reciclado",
+    "descricao": "Processos para garantir a origem e a qualidade do óleo coletado, desde o ponto de coleta até o produto final (biodiesel, sabão).",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/rastreabilidade_oleo",
+    "tags": [
+      "qualidade",
+      "certificação",
+      "rastreamento",
+      "cadeia de suprimentos"
+    ]
+  },
+  {
+    "nome": "Métodos de Solidificação de Óleo de Cozinha (DIY)",
+    "descricao": "Técnicas caseiras, como o uso de farinha ou resíduos sólidos, para transformar o óleo líquido em massa sólida para facilitar o descarte.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/solidificacao_diy",
+    "tags": [
+      "dicas domésticas",
+      "pré-descarte",
+      "métodos caseiros",
+      "facilidade"
+    ]
+  },
+  {
+    "nome": "O Desafio do Óleo Contaminado na Reciclagem",
+    "descricao": "Discussão sobre como a presença de água, restos de comida ou outros contaminantes afeta a eficiência do processo de reciclagem.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/oleo_contaminado",
+    "tags": [
+      "desafios",
+      "qualidade",
+      "contaminação",
+      "tratamento"
+    ]
+  },
+  {
+    "nome": "Programas de Troca de Óleo por Produtos Limpeza",
+    "descricao": "Análise de modelos de incentivo onde residências trocam volumes de óleo usado por sabão ou outros produtos ecológicos.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/troca_incentivo",
+    "tags": [
+      "incentivos",
+      "engajamento social",
+      "programas de troca",
+      "reciclagem"
+    ]
+  },
+  {
+    "nome": "Logística Reversa para Grandes Geradores de Óleo",
+    "descricao": "Foco nos sistemas de coleta especializados para restaurantes, bares e indústrias que produzem grandes volumes de óleo saturado.",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/logistica_grandes_geradores",
+    "tags": [
+      "setor alimentício",
+      "logística reversa",
+      "coleta comercial",
+      "restaurantes"
+    ]
+  },
+  {
+    "nome": "Conversão Termoquímica de Óleo Residual (Pirólise)",
+    "descricao": "Estudo sobre o método de pirólise que utiliza calor e ausência de oxigênio para decompor o óleo em combustíveis líquidos de maior valor.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/pirolise_oleo",
+    "tags": [
+      "pirólise",
+      "tecnologia avançada",
+      "combustíveis",
+      "resíduos"
+    ]
+  },
+  {
+    "nome": "O Óleo de Cozinha como Insumo para Tintas e Vernizes",
+    "descricao": "Exploração de nichos de mercado onde o óleo vegetal usado é processado para se tornar um componente em resinas e revestimentos.",
+    "data_criacao": "2021",
+    "link": "https://exemplo.com/oleo_tintas_vernizes",
+    "tags": [
+      "uso alternativo",
+      "insumos industriais",
+      "química",
+      "revestimentos"
+    ]
+  },
+  {
+    "nome": "Análise da Qualidade do Óleo para a Indústria Biodiesel",
+    "descricao": "Parâmetros técnicos (índice de acidez, umidade) que determinam a viabilidade e o preço de mercado do óleo coletado para produção de biodiesel.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/analise_qualidade",
+    "tags": [
+      "controle de qualidade",
+      "padrões",
+      "laboratório",
+      "biodiesel"
+    ]
+  },
+  {
+    "nome": "A Importância da Educação Comunitária na Coleta",
+    "descricao": "Estratégias de campanhas de conscientização e engajamento para aumentar a taxa de coleta e a participação dos moradores.",
+    "data_criacao": "2023",
+    "link": "https://exemplo.com/campanhas_coleta",
+    "tags": [
+      "educação ambiental",
+      "comunidade",
+      "campanhas",
+      "participação"
+    ]
+  },
+  {
+    "nome": "Recipientes e Funis Específicos para Descarte de Óleo",
+    "descricao": "Avaliação dos melhores tipos de embalagens e acessórios disponíveis no mercado para facilitar o despejo e transporte seguro do óleo.",
+    "data_criacao": "2022",
+    "link": "https://exemplo.com/recipientes_descarte",
+    "tags": [
+      "equipamentos",
+      "segurança",
+      "logística doméstica",
+      "armazenamento"
+    ]
+  },
+  {
+    "nome": "Estudo de Caso: Redução de Entupimentos em Redes de Esgoto",
+    "descricao": "Demonstração de como o aumento da coleta de óleo em uma cidade específica levou à redução de custos de manutenção e desentupimento.",
+    "data_criacao": "2024",
+    "link": "https://exemplo.com/estudo_esgoto_reducao",
+    "tags": [
+      "estudo de caso",
+      "infraestrutura",
+      "tratamento de água",
+      "saneamento básico"
+    ]
+  }
+]
